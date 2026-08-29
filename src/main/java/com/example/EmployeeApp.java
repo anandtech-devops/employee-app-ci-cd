@@ -21,6 +21,6 @@ public class EmployeeApp {
         System.out.println("Role          : Java Developer");
 
         System.out.println("================================");
-        System.out.println("Application started successfully!");
+        System.out.println("Application deployed automatically through Jenkins!");
     }
 }
